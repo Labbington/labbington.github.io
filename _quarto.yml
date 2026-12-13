@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - data/
+
+website:
+  title: "Allington Lab"
+  description: "Socio-ecological dynamics of land system change — Cornell University"
+  site-url: https://labbington.github.io
+  repo-url: https://github.com/Labbington/labbington.github.io
+  repo-actions: [edit, issue]
+  page-navigation: false
+  navbar:
+    background: primary
+    left:
+      - text: Home
+        href: index.qmd
+      - text: People
+        href: people.qmd
+      - text: Research
+        href: research.qmd
+      - text: Field Sites
+        href: field-sites.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: News
+        href: news.qmd
+      - text: Equity & Inclusion
+        href: equity.qmd
+      - text: Join Us
+        href: join.qmd
+    right:
+      - icon: github
+        href: https://github.com/Labbington
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Allington Lab · Cornell University"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

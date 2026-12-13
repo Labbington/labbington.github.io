@@ -1,0 +1,13 @@
+---
+title: "Jessie Dearing"
+subtitle: "PhD Student"
+description: "Private forest ownership and stewardship in the Southern Tier (Actus Foundation)"
+image: ../../images/people/placeholder.svg
+order: 3
+---
+
+::: {.todo}
+Placeholder — add a bio and photo.
+:::
+
+Jessie studies how changing forest ownership and parcelization are shaping forest composition and social-ecological resilience in the Southern Tier of New York and Pennsylvania.

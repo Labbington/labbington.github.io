@@ -1,0 +1,7 @@
+---
+title: "Equity & Inclusion"
+---
+
+::: {.todo}
+Placeholder — the lab's statement on equity and inclusion goes here. Suggested sections: our commitments; how we put them into practice (mentoring, fieldwork safety, authorship, community partnerships); resources at Cornell; and how to give feedback.
+:::

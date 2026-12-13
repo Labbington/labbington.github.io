@@ -1,0 +1,25 @@
+---
+title: "Join Us"
+---
+
+We welcome inquiries from prospective graduate students, postdocs, and Cornell undergraduates interested in land system science, landscape ecology, remote sensing, and socio-ecological systems.
+
+## Graduate students
+
+::: {.todo}
+Placeholder — describe whether you are recruiting this cycle, the relevant graduate field(s), and what to include in an inquiry email.
+:::
+
+## Undergraduates
+
+::: {.todo}
+Placeholder — describe research opportunities, credit/paid positions, and how to apply.
+:::
+
+## Postdocs
+
+::: {.todo}
+Placeholder — list open positions or fellowship opportunities you'd sponsor.
+:::
+
+**Contact:** gra38@cornell.edu

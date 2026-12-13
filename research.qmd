@@ -1,0 +1,109 @@
+---
+title: "Research"
+toc: true
+toc-location: right
+toc-title: "Themes"
+toc-depth: 2
+---
+
+Our research explores the socio-ecological dimensions of land system change, asking why and how ecosystems change in response to shifts in management, governance, and climate — and what those changes mean for the long-term resilience of the communities and landscapes that depend on them.
+
+We work at the intersection of landscape ecology, political ecology, human geography, and remote sensing. Across continents and ecosystem types, our questions share a common thread: land is not simply a biophysical resource. It is a socio-ecological system that reflects — and reproduces — patterns of power, knowledge, and environmental change. Understanding how those systems are managed, contested, and governed is essential to identifying pathways toward sustainability.
+
+Our work is organized around five interconnected research themes. See where these projects take place on the [field sites map](field-sites.qmd).
+
+## 1. Governance of Emerging Commons
+
+How do communities organize to manage shared natural resources — particularly when those resources are spatially diffuse, mobile, or not yet recognized as commons? This line of work draws on and contributes to common-pool resource theory, asking under what spatial, social, and institutional conditions cooperative governance can emerge.
+
+Our current focus is on wild pollinators as a shared, under-governed resource critical to global food security. Insect pollinator declines are threatening both biodiversity and agricultural livelihoods, particularly for smallholder farmers who depend on pollinator-sensitive crops. Yet despite the urgency, cooperative institutions to manage wild pollinators are almost entirely absent. We ask: why? And what would need to change for them to emerge?
+
+### The Pollinator Commons (NSF DISES)
+
+[Funded by the National Science Foundation, Dynamics of Integrated Socio-Environmental Systems program]{.project-meta}
+
+This project examines the spatially explicit dynamics and feedbacks within the pollinator-human socio-environmental system, with the overarching aim of understanding how and where collective action might emerge to govern the pollinator commons. We are conducting a structured comparison across two very different contexts: apple-farming communities in the fruit belts of the Western Himalayas (Uttarakhand, India) and the Finger Lakes region of Central New York. Both regions are characterized by smallholder farming, rapidly shifting land use and climate, and growing pollination scarcity — yet their institutional landscapes differ significantly. By working across both sites, we can ask how landscape context and configuration shape farmers' interest and capacity to engage in cooperative pollinator management, and at what scale such governance might become feasible.
+
+The project combines geospatial analysis, household surveys, participatory workshops, and community-engaged research. In Central New York, we are working with the Sustainable Farming program at Tompkins Cortland Community College; in Uttarakhand, we are partnering with the Center for Ecology Research and Development and Kumaon University, engaging six local youth as field researchers. Findings will be shared with farming communities through op-eds, workshops, and the Cornell Cooperative Extension Scaffolds podcast for apple growers.
+
+::: {.partners}
+**Partners:** Center for Ecology Research and Development (India); Dr. Aman Luthra, George Washington University; Dr. Matt Williamson, Boise State University; Dr. Monique Rivera, Cornell University; Dr. Ann Fraser; Dr. Preeti Virkar; Kumaon University; Tompkins Cortland Community College Sustainable Farming Program
+:::
+
+**Related publication:** Allington, G.R., & Luthra, A. (2024). Geographies of the pollinator commons. *Progress in Environmental Geography*, 3(1), 40–60. [doi:10.1177/27539687231224457](https://doi.org/10.1177/27539687231224457)
+
+## 2. Rangeland and Grassland Systems
+
+Rangelands and grasslands are among the most extensive and most threatened biomes on Earth. They also represent some of the most complex socio-ecological systems we know: highly variable environments, often governed by mobile or communal land use practices, increasingly strained by climate change, demographic shifts, and market forces. For over a decade, our lab has developed theoretical frameworks and empirical methods to understand how these systems change — and how they might be managed more sustainably.
+
+We combine long-term fieldwork, household surveys, remote sensing, and systems modeling to understand how herding practices, out-migration, land tenure, and governance interact to shape rangeland condition across scales. A central contribution of this work has been challenging dominant narratives about degradation — in Mongolia, in Inner Mongolia, and elsewhere — by demonstrating that social and institutional variability, not just ecology, determines land system outcomes.
+
+### Rural Outmigration and Grassland Change in Mongolia (NASA LCLUC)
+
+[Funded by the NASA Land-Cover/Land-Use Change program]{.project-meta}
+
+Mongolia's rangelands support 73% of the country's land area and the livelihoods of over 180,000 herding families. Since the democratic transition of the 1990s, rapid demographic change — particularly rural-to-urban migration — has fundamentally altered the structure of herding households, reducing labor availability and changing the nature of pastoral management. At the same time, climate change is increasing the frequency and severity of extreme weather events, further destabilizing pastoral systems.
+
+This project integrates extensive household surveys, multi-temporal remote sensing (Landsat, Harmonized Landsat-Sentinel-2, and drone imagery), and a socio-ecological systems framework to examine how rural outmigration is shaping grassland resilience across the central Mongolian steppe. We are developing novel multi-temporal algorithms for monitoring fractional grass cover and will link remotely sensed estimates of grassland condition to household-level social and economic data.
+
+::: {.partners}
+**Partners:** Dr. Qiongyu Huang, Smithsonian Conservation Biology Institute; Dr. Nicole Motzer, Montana State University; Dr. Tungalag Ulambayar, Mongolia
+:::
+
+### Grassland Futures (The Nature Conservancy / NAAG)
+
+[In collaboration with The Nature Conservancy, Nature United, World Wildlife Fund, Colorado State University, Michigan State University, University of Alberta, and University of Wyoming]{.project-meta}
+
+In 2022 alone, 1.9 million acres of intact grassland in the Great Plains were lost to row crop conversion. Once converted, grassland recovery is costly and takes decades. This large-scale collaborative project is developing robust, evidence-based strategies to increase grassland retention across the Great Plains of the US and Canada. Working across scales — from ranch-level dynamics to national policy and supply chains — the team is synthesizing data on conversion trends, identifying the social, economic, and institutional enabling conditions for retention, and developing participatory systems models. Cornell's contributions focus on spatial analysis and systems mapping.
+
+## 3. Land Cover Change and Land-Use Legacies
+
+Understanding how land systems change over time requires not just observing the present, but reconstructing the past. A significant thread of our work develops and applies novel remote sensing methods to characterize land cover change, particularly in landscapes where ecological change is gradual, patchy, or historically poorly documented.
+
+In northern China, we have used the full Landsat archive (via Google Earth Engine) to develop a timeseries-based classification approach that identifies land cover *trajectories* rather than snapshots — capturing the timing, magnitude, and form of vegetation change over 40+ years. In parallel, PhD student Brooke Iacone georeferenced declassified US surveillance imagery from the late 1960s to produce the first land cover baseline for the Xilingol grasslands of Inner Mongolia prior to the Cultural Revolution.
+
+An ongoing metastudy is compiling the empirical evidence on the biophysical impacts of large-scale afforestation in northern China — one of the largest tree-planting efforts in human history — and building a database to map plantation extent and fate over time.
+
+### Vegetation Trajectory Archetypes and Restoration Outcomes (NASA FINESST)
+
+[PhD student Julie Peeling; funded by NASA Future Investigators in NASA Earth and Space Science and Technology (2026–2028)]{.project-meta}
+
+This project develops a new framework for understanding how land-use legacies shape vegetation recovery trajectories, and what this means for restoration. Using multi-decadal remote sensing data, it identifies recurring archetypes of vegetation change and asks how knowledge of these trajectories can improve predictions of restoration potential and guide management decisions.
+
+## 4. Private Land Stewardship in the Northeast
+
+A newer thread in our research brings the same socio-ecological systems lens to forested landscapes in the northeastern United States. Most forest land in New York State is privately owned, and management knowledge, priorities, and practices vary enormously among the roughly 600,000 private forest owners who steward it. As parcels fragment and ownership transitions accelerate, the collective outcomes of individual decisions are increasingly consequential for forest resilience.
+
+### Many Owners, One Landscape: Forest Stewardship in the Southern Tier (Actus Foundation)
+
+[PhD student Jessie Dearing; funded by the Actus Foundation]{.project-meta}
+
+This project investigates the changing nature of forest ownership and management in the Southern Tier of New York and Pennsylvania. Using spatial analysis of land cover and parcel data, together with surveys and focus groups with private forest owners, it aims to understand how ownership transitions and parcelization are shaping forest composition and social-ecological resilience — and to inform more effective and equitable stewardship policy and outreach.
+
+### Small Woodlot Management in New York State (USDA Hatch)
+
+[Funded by the USDA Hatch Program, in collaboration with Cornell Cooperative Extension]{.project-meta}
+
+This project combines statewide GIS mapping of small forest parcels (1–15 acres) with surveys of small forest owners in Central New York and mobile laser scanning (LiDAR) to characterize the structural outcomes of different management approaches. Findings will guide statewide strategies to support resilient, well-managed forests.
+
+::: {.partners}
+**Collaborator:** Peter Smallidge, Cornell Cooperative Extension (State Forest Extension Specialist)
+:::
+
+## 5. Renewable Energy and Working Lands
+
+Energy transition is reshaping landscapes at an unprecedented pace, raising new questions about how solar, wind, and other renewable energy developments interact with ecological function, community wellbeing, and land use. With colleagues in the Grodsky Lab at Cornell, we bring landscape ecology and spatial modeling tools to these questions.
+
+### Ecosystem Services from Solar on Minelands: the Starfire Project
+
+[With The Nature Conservancy (Kentucky) and the Grodsky Lab at Cornell; co-PIs Grodsky and Allington]{.project-meta}
+
+Abandoned minelands in Appalachian coal-transition communities are a major opportunity for renewable energy development on already-degraded land. The Starfire Renewable Energy Center in Kentucky — one of the largest solar-on-minelands projects in the nation — offers a chance to design vegetation strategies that maximize ecological co-benefits (habitat connectivity, stormwater mitigation, carbon sequestration, pollinator habitat) alongside sheep grazing and community benefits. We use simulation modeling to evaluate the ecosystem service outcomes of alternative site treatments.
+
+::: {.partners}
+**Partners:** The Nature Conservancy (Kentucky); BrightNight; Rivian
+:::
+
+## Methods
+
+Across our projects we draw on a common toolkit: **remote sensing and geospatial analysis** (Google Earth Engine, Landsat, Sentinel-2, UAV imagery, mobile LiDAR); **social science methods** (household surveys, interviews, focus groups, participatory scenario planning); **ecological fieldwork** (vegetation monitoring, land cover classification, exclosure experiments); and **systems modeling** (agent-based models, spatial simulation, Bayesian hierarchical models). Landscape-scale questions require knowledge of the system on the ground — from the plants to the politics — and the analytical tools to make sense of complexity across scales.

@@ -1,0 +1,13 @@
+---
+title: "Julie Peeling"
+subtitle: "PhD Student"
+description: "Vegetation trajectory archetypes and restoration outcomes (NASA FINESST)"
+image: ../../images/people/placeholder.svg
+order: 3
+---
+
+::: {.todo}
+Placeholder — add a bio and photo.
+:::
+
+Julie's NASA FINESST project develops a framework for understanding how land-use legacies shape vegetation recovery trajectories and what that means for restoration outcomes (2026–2028).

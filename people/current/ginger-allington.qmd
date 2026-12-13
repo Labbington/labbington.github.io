@@ -1,0 +1,15 @@
+---
+title: "Ginger Allington"
+subtitle: "Principal Investigator"
+description: "Land system science, landscape ecology, political ecology"
+image: ../../images/people/placeholder.svg
+order: 1
+---
+
+::: {.todo}
+Placeholder — add a bio, photo, and links.
+:::
+
+Department of Natural Resources and the Environment, Cornell University.
+
+- **Email:** gra38@cornell.edu

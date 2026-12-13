@@ -1,0 +1,50 @@
+---
+title: "Allington Lab"
+subtitle: "Socio-ecological dynamics of land system change"
+listing:
+  id: latest-news
+  contents: news/posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description]
+  feed: false
+---
+
+::: {.hero}
+![](images/lab-2025.jpg){fig-alt="Collage of Allington Lab members doing fieldwork in a forest"}
+:::
+
+::: {.hero-caption}
+The Allington Lab, 2025.
+:::
+
+We study **why and how landscapes change** in response to shifts in management, governance, and climate — and what those changes mean for the communities and ecosystems that depend on them. Our work sits at the intersection of landscape ecology, political ecology, human geography, and remote sensing, with projects from the Mongolian steppe and the Western Himalayas to the forests and farms of New York.
+
+We are part of the Department of Natural Resources and the Environment at Cornell University.
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### [Research →](research.qmd)
+Five themes, from the governance of emerging commons to renewable energy on working lands.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### [Field Sites →](field-sites.qmd)
+An interactive map of where we work, and with whom.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### [Join Us →](join.qmd)
+Opportunities for graduate students, undergraduates, and postdocs.
+:::
+
+::::
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[All news →](news.qmd)

@@ -1,0 +1,7 @@
+---
+title: "Example Alum (replace me)"
+subtitle: "MS Student, 2021–2023"
+description: "Now: Analyst at Example Organization"
+---
+
+Replace this file with a real alum, or delete it once the first alumni are added.

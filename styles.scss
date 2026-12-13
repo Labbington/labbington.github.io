@@ -1,0 +1,62 @@
+/*-- scss:defaults --*/
+// Change these two colors to re-theme the whole site.
+$primary: #2f5d50;     // forest green
+$secondary: #b31b1b;   // Cornell carnelian (accents)
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Lora:wght@500;600&display=swap');
+$font-family-sans-serif: "Source Sans 3", system-ui, sans-serif;
+$headings-font-family: "Lora", Georgia, serif;
+$link-color: $primary;
+$navbar-fg: #ffffff;
+
+/*-- scss:rules --*/
+.hero {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  img { width: 100%; display: block; }
+}
+
+.hero-caption {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-top: -1.5rem;
+  margin-bottom: 2rem;
+}
+
+.theme-card {
+  border-left: 4px solid $primary;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: #f6f8f7;
+  border-radius: 0 6px 6px 0;
+  h4 { margin-top: 0; font-size: 1.1rem; }
+  p { margin-bottom: 0; }
+}
+
+.project-meta {
+  font-style: italic;
+  color: #5a6b66;
+}
+
+.partners {
+  font-size: 0.95rem;
+  background: #f6f8f7;
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+}
+
+// People grid: square, rounded portraits
+.quarto-grid-item .card-img-top {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.todo {
+  background: #fff7e0;
+  border: 1px dashed #d9a400;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}

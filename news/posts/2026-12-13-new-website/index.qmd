@@ -1,0 +1,11 @@
+---
+title: "Welcome to our new website"
+description: "The Allington Lab site has a new home, built and maintained by the whole lab."
+date: 2026-12-13
+categories: [lab]
+image: ../../../images/lab-2025.jpg
+---
+
+We've moved our website to [Quarto](https://quarto.org) and GitHub, so every lab member can now add news, update their profile, and share project updates directly.
+
+Watch this space for fieldwork updates, new papers, awards, and other lab happenings.

@@ -1,0 +1,38 @@
+---
+title: "People"
+listing:
+  - id: current
+    contents: people/current
+    type: grid
+    sort: ["order", "title"]
+    fields: [image, title, subtitle, description]
+    image-height: 220px
+    grid-columns: 4
+    filter-ui: false
+    sort-ui: false
+  - id: alumni
+    contents: people/alumni
+    type: table
+    sort: "title"
+    fields: [title, subtitle, description]
+    field-display-names:
+      title: "Name"
+      subtitle: "Role in lab"
+      description: "Now"
+    filter-ui: false
+    sort-ui: false
+---
+
+## Current members
+
+::: {#current}
+:::
+
+## Alumni
+
+::: {#alumni}
+:::
+
+::: {.todo}
+**To add yourself:** copy `people/_template.qmd` into `people/current/` (or `people/alumni/`), rename it `firstname-lastname.qmd`, fill in the fields, and put a square photo in `images/people/`. See `CONTRIBUTING.md`.
+:::

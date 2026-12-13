@@ -1,0 +1,54 @@
+---
+title: "Field Sites"
+subtitle: "Where we work"
+---
+
+Click a marker to see the project and a link to more detail on the [Research](research.qmd) page.
+
+```{ojs}
+//| echo: false
+sites = FileAttachment("data/field-sites.csv").csv({ typed: true })
+L = require("leaflet@1.9.4")
+```
+
+```{=html}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+```
+
+```{ojs}
+//| echo: false
+map = {
+  const container = html`<div style="height: 540px; border-radius: 8px;"></div>`;
+  yield container;
+  const m = L.map(container, { scrollWheelZoom: false, worldCopyJump: true });
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
+    maxZoom: 18
+  }).addTo(m);
+  const markers = sites.map(s => {
+    const more = s.link ? `<br><a href="${s.link}">More about this project →</a>` : "";
+    return L.circleMarker([s.lat, s.lng], {
+      radius: 8, color: "#ffffff", weight: 2, fillColor: "#2f5d50", fillOpacity: 0.9
+    }).bindPopup(`<strong>${s.name}</strong><br><em>${s.project}</em><br>${s.description}${more}`).addTo(m);
+  });
+  m.fitBounds(L.featureGroup(markers).getBounds().pad(0.15));
+}
+```
+
+## All sites
+
+```{ojs}
+//| echo: false
+html`<table class="table table-sm">
+  <thead><tr><th>Site</th><th>Project</th><th>Research theme</th></tr></thead>
+  <tbody>${sites.map(s => html`<tr>
+    <td>${s.name}</td>
+    <td>${s.link ? html`<a href="${s.link}">${s.project}</a>` : s.project}</td>
+    <td>${s.theme}</td>
+  </tr>`)}</tbody>
+</table>`
+```
+
+::: {.todo}
+**To add or edit a site:** edit `data/field-sites.csv` (one row per site — name, project, theme, latitude, longitude, description, link). Coordinates here are approximate regional centers; please check them, and fill in the Arizona and Ozarks rows.
+:::

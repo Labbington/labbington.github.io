@@ -1,0 +1,13 @@
+---
+title: "Publications"
+---
+
+Lab members are in **bold**. For a complete and up-to-date list, see [Google Scholar](#).
+
+::: {.todo}
+Add the Google Scholar link above, then paste in publications by year (newest first). Option for later: keep a `publications.bib` file and render it automatically.
+:::
+
+## 2024
+
+- **Allington, G.R.**, & Luthra, A. (2024). Geographies of the pollinator commons. *Progress in Environmental Geography*, 3(1), 40–60. [doi:10.1177/27539687231224457](https://doi.org/10.1177/27539687231224457)
