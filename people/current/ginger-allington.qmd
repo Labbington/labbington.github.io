@@ -1,7 +1,7 @@
 ---
 title: "Ginger Allington"
 subtitle: "Principal Investigator"
-description: "Land system science, landscape ecology, political ecology"
+description: "Land system science, landscape ecology"
 image: ../../images/people/placeholder.svg
 order: 1
 ---
