@@ -6,8 +6,5 @@ image: ../../images/people/placeholder.svg
 order: 3
 ---
 
-::: {.todo}
-Placeholder — confirm current status (move to `people/alumni/` if graduated), add bio and photo.
-:::
-
 Brooke georeferenced declassified 1960s US surveillance imagery to produce the first land cover baseline for the Xilingol grasslands before the Cultural Revolution.
+
