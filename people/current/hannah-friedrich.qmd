@@ -8,7 +8,7 @@ image: ../../images/people/firstname-lastname.jpg   # square photo, ~600x600, un
 order: 2                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 = undergrads
 ---
 
-A short bio (3–6 sentences): background, what you work on in the lab, and anything else you'd like to share.
+As a Postdoc on the [Conservation and Land Use Planning] team within the Hudson River Estuary Program, Hannah is currently comparing how regional ecological connectivity data can be applied to local scales within the Hudson River. Her dissertation used satellite imagery to document disparities in housing recovery and the mechanism of property insurance litigation in housing hurricane recovery in Southwest Louisiana. Hannah loves to use mixed methods and diverse data sources to ask questions about human-environment relationships. She earned her PhD in Geography from the University of Arizona, her Master’s in Geography from Oregon State University and her Bachelor’s in Geography and Geographic Information Systems/Cartography from the University of Wisconsin-Madison.
 
 - **Email:** hkf9@cornell.edu
-- **Links:** [Google Scholar](#) · [ORCID](#) · [Personal site](#)
+- **Links:** [Google Scholar](https://scholar.google.com/citations?user=gesDVuEAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-5661-615X) · [Personal site](https://hannahkfriedrich.com/)
