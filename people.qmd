@@ -29,7 +29,7 @@ listing:
 :::
 
 ## LAB PETS! 
-::: {#dogs}
+::: {#lab-pets}
 :::
 
 ## Alumni
