@@ -1,0 +1,14 @@
+---
+# Copy this file into people/current/ or people/alumni/ and rename it
+# firstname-lastname.qmd (files starting with _ are not published). as
+title: "Lab Pets!"
+subtitle: "Field assistants and emotional support"  # roles: Scout, ...
+description: "One-line research focus"   # for alumni: where you are now
+image: ../../images/people/firstname-lastname.jpg   # square photo, ~600x600, under 300 KB
+order: 3                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 = undergrads
+---
+
+A short bio (3–6 sentences): background, what you work on in the lab, and anything else you'd like to share.
+
+- **Email:** netid@cornell.edu
+- **Links:** [Google Scholar](#) · [ORCID](#) · [Personal site](#)
