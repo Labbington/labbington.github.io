@@ -2,16 +2,16 @@
 title: "Ryan C. Blackburn"
 subtitle: "Postdoc"
 description: "Landscape ecology and remote sensing"
-image: ../../images/people/Ryan-Blackburn.jpeg
+image: ../../images/people/Ryan-Blackburn.jpg
 order: 3
 ---
 
 
-![](../../images/people/Ryan-Blackburn.jpeg)
+![](../../images/people/Ryan-Blackburn.jpg)
 
 Ryan studies how disturbance and land use reshapes the arrangement of plant communities, and how those changes shape ecological communities.
 
 Ashley School of Global Development & the Environment, Cornell University.
 
 - **Email:** RCBlackburn@cornell.edu
-- **Links:** [Google Scholar](https://scholar.google.com/citations?user=qBzoevIAAAAJ&hl=en&oi=ao) · [ORCID](0000-0002-2952-0865) [personal website](https://rcblackburn.github.io/)
+- **Links:** [Google Scholar](https://scholar.google.com/citations?user=qBzoevIAAAAJ&hl=en&oi=ao) · [ORCID](0000-0002-2952-0865) [Website](https://rcblackburn.github.io/)
