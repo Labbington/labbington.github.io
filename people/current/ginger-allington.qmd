@@ -6,11 +6,10 @@ image: ../../images/people/Ginger-Allington.jpeg
 order: 1
 ---
 
-::: 
-![Ginger Allington](../../images/people/Ginger-Allington.jpeg)
-:::
 
-::: { todo}
+![Ginger Allington](../../images/people/Ginger-Allington.jpeg)
+
+::: { .todo}
 Ginger Put your BIO HERE.
 :::
 - **Email:** gra38@cornell.edu
