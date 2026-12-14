@@ -7,7 +7,7 @@ order: 3
 ---
 
 ::: {.todo}
-Placeholder — add a bio, photo, and links. add text as needed.
+Environmental scientist and project lead with 10+ years designing, and delivering applied renewable energy projects — utility-scale solar demonstrations, agrivoltaics, and decision-support tools — alongside non-profits, solar developers, national laboratories, farmers, and community groups. Strong record of translating technical results into practical guidance for non-technical audiences. [Google Scholar](https://scholar.google.com/citations?user=eak3H8gAAAAJ&hl=en&oi=ao)
 :::
 
 Ashley School of Global Development & the Environment, Cornell University.
