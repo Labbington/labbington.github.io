@@ -28,6 +28,10 @@ listing:
 ::: {#current}
 :::
 
+## LAB PETS! 
+::: {#dogs}
+:::
+
 ## Alumni
 
 ::: {#alumni}
