@@ -1,0 +1,16 @@
+---
+# Copy this file into people/current/ or people/alumni/ and rename it
+# firstname-lastname.qmd (files starting with _ are not published).
+title: "Rachel Whiteside "
+subtitle: "PhD Student"            
+description: "One-line research focus"   # for alumni: where you are now
+image: ../../images/people/Rachel-Whiteside.jpg   # square photo, ~600x600, under 300 KB
+order: 3                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 = undergrads
+---
+
+::: {.todo}
+![](../../images/people/Rachel-Whiteside.jpg)
+:::
+
+- **Email:** rw734@cornell.edu
+- **Links:** [Google Scholar](#) · [ORCID](#) · [Personal site](#)

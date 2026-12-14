@@ -9,6 +9,7 @@ You can do everything below in your browser on github.com — no software needed
 1. Upload a square photo (about 600×600 px, under 300 KB) to `images/people/`, named `firstname-lastname.jpg`.
 2. Open `people/_template.qmd` and copy its contents.
 3. In `people/current/`, create `firstname-lastname.qmd`, paste, and fill in your details. Set `image:` to `../../images/people/firstname-lastname.jpg`.
+4. Insert the image into the page by typing `![caption-if-you-want-one](../../images/people/firstname-lastname.jpg)` in the location you want the image.
 
 When you graduate or leave, move your file to `people/alumni/` and change `subtitle` to your role and years (e.g. `PhD Student, 2020–2025`) and `description` to where you are now.
 
