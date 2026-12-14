@@ -4,7 +4,7 @@
 title: "Hannah Friedrich"
 subtitle: "Postdoctoral Associate"            # role: PI, Postdoc, PhD Student, MS Student, Undergraduate, Staff...
 description: "Terrestrial connectivity within the Hudson River Estuary"   # for alumni: where you are now
-image: ../../images/people/firstname-lastname.jpg   # square photo, ~600x600, under 300 KB
+image: ../../images/people/Friedrich-Cropped-Image.jpg   # square photo, ~600x600, under 300 KB
 order: 2                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 = undergrads
 ---
 
