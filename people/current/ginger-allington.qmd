@@ -2,7 +2,7 @@
 title: "Ginger Allington"
 subtitle: "Principal Investigator"
 description: "Land system science, landscape ecology"
-image: ../../images/people/placeholder.svg
+image: ../../images/people/Ginger-Allington.jpeg
 order: 1
 ---
 
@@ -10,6 +10,6 @@ order: 1
 Placeholder — add a bio, photo, and links.
 :::
 
-Department of Natural Resources and the Environment, Cornell University.
+Ashley School of Global Development & the Environment, Cornell University.
 
 - **Email:** gra38@cornell.edu
