@@ -2,7 +2,7 @@
 title: "Chong-Seok Choi"
 subtitle: "Postdoc"
 description: "Water-energy-food nexus, land-use impacts of energy development, landscape hydrology"
-image: ../../images/people/chongseok-choi.jpeg
+image: ../../images/people/chongseok-choi2.jpeg
 order: 3
 ---
 
