@@ -4,9 +4,11 @@
 title: "Hannah Friedrich"
 subtitle: "Postdoctoral Associate"            # role: PI, Postdoc, PhD Student, MS Student, Undergraduate, Staff...
 description: "Terrestrial connectivity within the Hudson River Estuary"   # for alumni: where you are now
-image: ../../images/people/Friedrich-Cropped-Image.jpg   # square photo, ~600x600, under 300 KB
+image: ../../images/people/Friedrich_Cropped_Image.jpg   # square photo, ~600x600, under 300 KB
 order: 2                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 = undergrads
 ---
+
+![Hannah Friedrich](../../images/people/Friedrich_Cropped_Image.jpg) 
 
 As a Postdoc on the [Conservation and Land Use Planning](https://hudson.dnr.cals.cornell.edu/) team within the Hudson River Estuary Program, Hannah is currently comparing how regional ecological connectivity data can be applied to local scales within the Hudson River. Her dissertation used satellite imagery to document disparities in housing recovery and the mechanism of property insurance litigation in housing hurricane recovery in Southwest Louisiana. Hannah loves to use mixed methods and diverse data sources to ask questions about human-environment relationships. She earned her PhD in Geography from the University of Arizona, her Master’s in Geography from Oregon State University and her Bachelor’s in Geography and Geographic Information Systems/Cartography from the University of Wisconsin-Madison.
 
