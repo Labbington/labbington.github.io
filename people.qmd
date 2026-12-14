@@ -29,6 +29,11 @@ listing:
 :::
 
 ## LAB PETS! 
+::: {layout-ncol=2}
+![Bean hard at work sampling with pan traps at Arnot forest](images/lab-pets/Bean-Arnot.jpeg)
+ 
+![This is Jimi. He chases monkeys so Ryan can scan the forest plots.](images/lab-pets/Jimi.jpeg)
+:::
 ::: {#lab-pets}
 :::
 
