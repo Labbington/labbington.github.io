@@ -6,7 +6,7 @@ order: 2                           # 1 = PI, 2 = postdocs, 3 = grad students, 4 
 ---
 
 
-![](../../images/people/Rachel-Whiteside.jpg)
+![](../../images/people/Sumaiya-Tabassum.jpg)
 Sumaiya  
 
 - **Email:** st2347@cornell.edu
