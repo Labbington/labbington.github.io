@@ -2,7 +2,7 @@
 title: "Ryan C. Blackburn"
 subtitle: "Postdoc"
 description: "Landscape ecology and remote sensing"
-image: ../../images/people/Ryan-Blackburn.jpeg
+image: ../../images/people/ryan-blackburn.jpeg
 order: 1
 ---
 
