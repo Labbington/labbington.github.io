@@ -1,0 +1,15 @@
+---
+title: "Chong-Seok Choi"
+subtitle: "PostDoc Researcher"
+description: "Land-use impacts of energy development, landscape hydrology"
+image: ../../images/people/chongseok-choi.jpeg
+order: 1
+---
+
+::: {.todo}
+Placeholder — add a bio, photo, and links. add text as needed.
+:::
+
+Ashley School of Global Development & the Environment, Cornell University.
+
+- **Email:** cc3226@cornell.edu
