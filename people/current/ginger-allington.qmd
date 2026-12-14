@@ -7,7 +7,7 @@ order: 1
 ---
 
 ::: {.todo}
-Placeholder — add a bio, photo, and links. add text as needed.
+! [Ginger Allington](../../images/people/Ginger-Allington.jpeg)
 :::
 
 Ashley School of Global Development & the Environment, Cornell University.
