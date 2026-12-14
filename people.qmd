@@ -34,9 +34,11 @@ listing:
  
 ![This is Jimi. He chases monkeys so Ryan can scan the forest plots.](images/lab-pets/Jimi.jpeg){width=2in}
 
-![caption for Somi](images/lab-pets/somi.jpeg){width=2in}
+![caption for Somi](images/lab-pets/somi.jpeg){width=4in}
 
 ![caption for Oreo](images/lab-pets/oreo.jpeg){width=2in}
+
+![Abodo (Julie's cat) also aspires to climb trees, but for more nefarious reasons than science.](images/lab-pets/Abodo.jpeg){width=2in}
 
 
 :::
