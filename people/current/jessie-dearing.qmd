@@ -1,7 +1,7 @@
 ---
 title: "Jessie Dearing"
 subtitle: "PhD Student"
-description: "Private forest ownership and stewardship in the Southern Tier (Actus Foundation)"
+description: "Private forest ownership and stewardship in the Southern Tier"
 image: ../../images/people/placeholder.svg
 order: 3
 ---
