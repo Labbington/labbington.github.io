@@ -35,7 +35,7 @@ Edit `data/field-sites.csv`. Each row is one marker: `name, project, theme, lat,
 
 ## Add a publication
 
-Edit `publications.qmd` and add the reference under the right year, newest first. Put lab members' names in `**bold**`.
+Edit or update `publications.bib` Commit changes.
 
 ## Markdown basics
 
